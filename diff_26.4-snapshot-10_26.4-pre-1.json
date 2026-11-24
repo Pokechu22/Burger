@@ -1,0 +1,319 @@
+{
+    "achievements": {},
+    "language": {
+        "chat_screen": {
+            "restricted_friends_only": [
+                null,
+                "You can only see friends' chat. Click this message for details."
+            ],
+            "restricted_friends_only.narration": [
+                null,
+                "You can only see messages from friends. Go to the Restrictions screen in World Options for more information."
+            ]
+        },
+        "subtitles": {
+            "entity.arrow.shoot": [
+                "Arrow is fired",
+                "Bow fires"
+            ],
+            "entity.ice_ball.throw": [
+                "Ice Ball flies",
+                "Ice Ball is thrown"
+            ],
+            "item.axe.wax_off": [
+                "Wax off",
+                "Wax is removed"
+            ],
+            "item.honeycomb.wax_on": [
+                "Wax on",
+                "Wax is applied"
+            ]
+        }
+    },
+    "sounds": {
+        "entity.arrow.shoot": [
+            {
+                "field": "ARROW_SHOOT",
+                "id": 67,
+                "name": "entity.arrow.shoot",
+                "sounds": [
+                    {
+                        "hash": "4a6c47aa4f8c2cfe3237b250ed19b8714d611fd2",
+                        "name": "random/bow"
+                    }
+                ],
+                "subtitle": "Arrow is fired",
+                "subtitle_key": "subtitles.entity.arrow.shoot"
+            },
+            {
+                "field": "ARROW_SHOOT",
+                "id": 67,
+                "name": "entity.arrow.shoot",
+                "sounds": [
+                    {
+                        "hash": "4a6c47aa4f8c2cfe3237b250ed19b8714d611fd2",
+                        "name": "random/bow"
+                    }
+                ],
+                "subtitle": "Bow fires",
+                "subtitle_key": "subtitles.entity.arrow.shoot"
+            }
+        ],
+        "entity.ice_ball.throw": [
+            {
+                "field": "ICE_BALL_THROW",
+                "id": 1347,
+                "name": "entity.ice_ball.throw",
+                "sounds": [
+                    {
+                        "hash": "9e47c83d26e59e926aebf5ee513dfb1d33739b9a",
+                        "name": "entity/ice_ball/bow"
+                    }
+                ],
+                "subtitle": "Ice Ball flies",
+                "subtitle_key": "subtitles.entity.ice_ball.throw"
+            },
+            {
+                "field": "ICE_BALL_THROW",
+                "id": 1347,
+                "name": "entity.ice_ball.throw",
+                "sounds": [
+                    {
+                        "hash": "9e47c83d26e59e926aebf5ee513dfb1d33739b9a",
+                        "name": "entity/ice_ball/bow"
+                    }
+                ],
+                "subtitle": "Ice Ball is thrown",
+                "subtitle_key": "subtitles.entity.ice_ball.throw"
+            }
+        ],
+        "item.axe.wax_off": [
+            {
+                "field": "AXE_WAX_OFF",
+                "id": 70,
+                "name": "item.axe.wax_off",
+                "sounds": [
+                    {
+                        "hash": "c1d3c3ae071526e455a980e1ed0d2a408a0e0235",
+                        "name": "item/axe/wax_off1"
+                    },
+                    {
+                        "hash": "c1d3c3ae071526e455a980e1ed0d2a408a0e0235",
+                        "name": "item/axe/wax_off1",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "c1d3c3ae071526e455a980e1ed0d2a408a0e0235",
+                        "name": "item/axe/wax_off1",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "d700f02f29c166b746a60fdd35177207ee614ec8",
+                        "name": "item/axe/wax_off2"
+                    },
+                    {
+                        "hash": "d700f02f29c166b746a60fdd35177207ee614ec8",
+                        "name": "item/axe/wax_off2",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "d700f02f29c166b746a60fdd35177207ee614ec8",
+                        "name": "item/axe/wax_off2",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "6cb547d2f95e1ccf54cc5e836f1a6d873bb66b33",
+                        "name": "item/axe/wax_off3"
+                    },
+                    {
+                        "hash": "6cb547d2f95e1ccf54cc5e836f1a6d873bb66b33",
+                        "name": "item/axe/wax_off3",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "6cb547d2f95e1ccf54cc5e836f1a6d873bb66b33",
+                        "name": "item/axe/wax_off3",
+                        "pitch": 1.1
+                    }
+                ],
+                "subtitle": "Wax off",
+                "subtitle_key": "subtitles.item.axe.wax_off"
+            },
+            {
+                "field": "AXE_WAX_OFF",
+                "id": 70,
+                "name": "item.axe.wax_off",
+                "sounds": [
+                    {
+                        "hash": "c1d3c3ae071526e455a980e1ed0d2a408a0e0235",
+                        "name": "item/axe/wax_off1"
+                    },
+                    {
+                        "hash": "c1d3c3ae071526e455a980e1ed0d2a408a0e0235",
+                        "name": "item/axe/wax_off1",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "c1d3c3ae071526e455a980e1ed0d2a408a0e0235",
+                        "name": "item/axe/wax_off1",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "d700f02f29c166b746a60fdd35177207ee614ec8",
+                        "name": "item/axe/wax_off2"
+                    },
+                    {
+                        "hash": "d700f02f29c166b746a60fdd35177207ee614ec8",
+                        "name": "item/axe/wax_off2",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "d700f02f29c166b746a60fdd35177207ee614ec8",
+                        "name": "item/axe/wax_off2",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "6cb547d2f95e1ccf54cc5e836f1a6d873bb66b33",
+                        "name": "item/axe/wax_off3"
+                    },
+                    {
+                        "hash": "6cb547d2f95e1ccf54cc5e836f1a6d873bb66b33",
+                        "name": "item/axe/wax_off3",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "6cb547d2f95e1ccf54cc5e836f1a6d873bb66b33",
+                        "name": "item/axe/wax_off3",
+                        "pitch": 1.1
+                    }
+                ],
+                "subtitle": "Wax is removed",
+                "subtitle_key": "subtitles.item.axe.wax_off"
+            }
+        ],
+        "item.honeycomb.wax_on": [
+            {
+                "field": "HONEYCOMB_WAX_ON",
+                "id": 569,
+                "name": "item.honeycomb.wax_on",
+                "sounds": [
+                    {
+                        "hash": "5e7f45451e2d0bcc22173a977e395454654b5ca5",
+                        "name": "item/honeycomb/wax_on1"
+                    },
+                    {
+                        "hash": "5e7f45451e2d0bcc22173a977e395454654b5ca5",
+                        "name": "item/honeycomb/wax_on1",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "5e7f45451e2d0bcc22173a977e395454654b5ca5",
+                        "name": "item/honeycomb/wax_on1",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "8260c62cccc2b437bf3dab9f2aae999d857b3335",
+                        "name": "item/honeycomb/wax_on2"
+                    },
+                    {
+                        "hash": "8260c62cccc2b437bf3dab9f2aae999d857b3335",
+                        "name": "item/honeycomb/wax_on2",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "8260c62cccc2b437bf3dab9f2aae999d857b3335",
+                        "name": "item/honeycomb/wax_on2",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "83e1905e00f9a0516548844c6b0383959c1d422d",
+                        "name": "item/honeycomb/wax_on3"
+                    },
+                    {
+                        "hash": "83e1905e00f9a0516548844c6b0383959c1d422d",
+                        "name": "item/honeycomb/wax_on3",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "83e1905e00f9a0516548844c6b0383959c1d422d",
+                        "name": "item/honeycomb/wax_on3",
+                        "pitch": 1.1
+                    }
+                ],
+                "subtitle": "Wax on",
+                "subtitle_key": "subtitles.item.honeycomb.wax_on"
+            },
+            {
+                "field": "HONEYCOMB_WAX_ON",
+                "id": 569,
+                "name": "item.honeycomb.wax_on",
+                "sounds": [
+                    {
+                        "hash": "5e7f45451e2d0bcc22173a977e395454654b5ca5",
+                        "name": "item/honeycomb/wax_on1"
+                    },
+                    {
+                        "hash": "5e7f45451e2d0bcc22173a977e395454654b5ca5",
+                        "name": "item/honeycomb/wax_on1",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "5e7f45451e2d0bcc22173a977e395454654b5ca5",
+                        "name": "item/honeycomb/wax_on1",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "8260c62cccc2b437bf3dab9f2aae999d857b3335",
+                        "name": "item/honeycomb/wax_on2"
+                    },
+                    {
+                        "hash": "8260c62cccc2b437bf3dab9f2aae999d857b3335",
+                        "name": "item/honeycomb/wax_on2",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "8260c62cccc2b437bf3dab9f2aae999d857b3335",
+                        "name": "item/honeycomb/wax_on2",
+                        "pitch": 1.1
+                    },
+                    {
+                        "hash": "83e1905e00f9a0516548844c6b0383959c1d422d",
+                        "name": "item/honeycomb/wax_on3"
+                    },
+                    {
+                        "hash": "83e1905e00f9a0516548844c6b0383959c1d422d",
+                        "name": "item/honeycomb/wax_on3",
+                        "pitch": 0.9
+                    },
+                    {
+                        "hash": "83e1905e00f9a0516548844c6b0383959c1d422d",
+                        "name": "item/honeycomb/wax_on3",
+                        "pitch": 1.1
+                    }
+                ],
+                "subtitle": "Wax is applied",
+                "subtitle_key": "subtitles.item.honeycomb.wax_on"
+            }
+        ]
+    },
+    "stats": {},
+    "tags": {},
+    "version": {
+        "data": [
+            5130,
+            5131
+        ],
+        "id": [
+            "26.4-snapshot-10",
+            "26.4-pre-1"
+        ],
+        "name": [
+            "26.4 Snapshot 10",
+            "26.4 Pre-Release 1"
+        ],
+        "protocol": [
+            1073742172,
+            1073742173
+        ]
+    }
+}
