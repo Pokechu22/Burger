@@ -1,0 +1,47 @@
+{
+    "achievements": {},
+    "language": {
+        "narration": {
+            "slot.usage.focused.store": [
+                null,
+                "Press Enter to store %s in %s"
+            ],
+            "slot.usage.hovered.store": [
+                null,
+                "Left-click to store %s in %s"
+            ]
+        }
+    },
+    "sounds": {},
+    "stats": {},
+    "tags": {
+        "block/wall_side_shape_override": [
+            null,
+            {
+                "name": "wall_side_shape_override",
+                "type": "block",
+                "values": [
+                    "minecraft:honey_block"
+                ]
+            }
+        ]
+    },
+    "version": {
+        "data": [
+            5131,
+            5132
+        ],
+        "id": [
+            "26.4-pre-1",
+            "26.4-pre-2"
+        ],
+        "name": [
+            "26.4 Pre-Release 1",
+            "26.4 Pre-Release 2"
+        ],
+        "protocol": [
+            1073742173,
+            1073742174
+        ]
+    }
+}
